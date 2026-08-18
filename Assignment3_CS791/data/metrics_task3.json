@@ -1,0 +1,10 @@
+{
+  "TSMC[topk=10; N=8; beta=1.0]": {
+    "expected_reward": 8.812181195025394,
+    "mean_nll": 161.15829092530544,
+    "perplexity": 15.00738937236816,
+    "avg_length": 59.500000000000036,
+    "entropy": 5.30046768263151,
+    "num_samples": 160
+  }
+}

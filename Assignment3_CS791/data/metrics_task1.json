@@ -1,0 +1,10 @@
+{
+  "IS[topk=10; beta=5.0]": {
+    "expected_reward": 12.42223838522338,
+    "mean_nll": 101.1949556733775,
+    "perplexity": 7.820965758546748,
+    "avg_length": 49.199999920452804,
+    "entropy": 5.63667212016804,
+    "num_samples": 50
+  }
+}
